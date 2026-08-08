@@ -3,14 +3,13 @@
 @namespace    dumbovita
 @homepage     https://github.com/dumbovita/unbrave-search
 @author       dumbovita
-@version      3.1
+@version      4
 @description  hides AI features and unnecessary popups in Brave Search
 ==/UserStyle== */
 
 @-moz-document domain("search.brave.com") {
 
     #submit-llm-button,
-    #ai-features-button,
     #chatllm-main-answer-content,
     #llm-snippet,
     #chatllm-conversation,
@@ -26,7 +25,12 @@
     .download-cta,
     [class*="llm-"],
     .before-quick-goggles,
+    .premium-cta,
     dialog:has(.promo-content) {
         display: none !important;
+    }
+
+    #ai-features-button {
+        visibility: hidden !important;
     }
 }
